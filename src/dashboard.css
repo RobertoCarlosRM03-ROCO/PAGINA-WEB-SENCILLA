@@ -1,0 +1,35 @@
+.dash-container {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  min-height: 100vh;
+  padding: 20px;
+  color: white;
+}
+
+.dash-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.dash-content {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  padding: 20px;
+  width: 250px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  cursor: pointer;
+  transition: transform .2s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card-blue { background: #3498db; }
+.card-green { background: #2ecc71; }
+.card-yellow { background: #f1c40f; }
